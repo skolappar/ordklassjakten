@@ -228,3 +228,10 @@ button { font: inherit; color: inherit; touch-action: manipulation; }
 .hud #kotten-hud,.hud .kotten-hud,.hud #kotten,.hud #kotten-hud-plats{display:none}
 .hud{padding-left:calc(88px + env(safe-area-inset-left))}
 .hud{min-height:76px}
+@media (max-width:480px){
+  .hud{gap:6px}
+  .hud-vanster{gap:6px}
+  .niva{font-size:14px;padding:5px 9px}
+  .prickar{gap:3px}
+  .prickar i{width:8px;height:8px;flex-shrink:0}
+}
